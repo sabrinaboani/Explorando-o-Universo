@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explorando o Universo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#planetas">Planetas</a></li>
+                <li><a href="#estrelas">Estrelas</a></li>
+                <li><a href="#galaxias">Galáxias</a></li>
+                <li><a href="#curiosidades">Curiosidades</a></li>
+            </ul>
+        </nav>
+        <h1>Explorando o Universo</h1>
+        <p>Descubra os mistérios do espaço e as maravilhas do cosmos</p>
+    </header>
+
+    <section id="planetas" class="cards">
+        <div class="card">
+            <img src="./imagens/terra.jpg" alt="Terra">
+            <h2>Terra</h2>
+            <p>Nosso planeta azul, lar de milhões de espécies e civilizações.</p>
+        </div>
+        <div class="card">
+            <img src="./imagens/marte.jpg" alt="Marte">
+            <h2>Marte</h2>
+            <p>O planeta vermelho, alvo de várias missões de exploração.</p>
+        </div>
+        <div class="card">
+            <img src="./imagens/jupiter.jpg" alt="Júpiter">
+            <h2>Júpiter</h2>
+            <p>O maior planeta do sistema solar, conhecido por suas enormes tempestades.</p>
+        </div>
+    </section>
+
+    <section id="estrelas" class="cards">
+        <div class="card">
+            <img src="./imagens/sol.jpg" alt="Sol">
+            <h2>O Sol</h2>
+            <p>Estrela central do sistema solar, fonte de luz e energia para a vida.</p>
+        </div>
+        <div class="card">
+            <img src="./imagens/estrelas.jpg" alt="Estrelas">
+            <h2>Estrelas distantes</h2>
+            <p>Milhões de estrelas na nossa galáxia, cada uma com sua própria história.</p>
+        </div>
+    </section>
+
+    <section id="galaxias" class="cards">
+        <div class="card">
+            <img src="./imagens/andromeda.jpg" alt="Andrômeda">
+            <h2>Galáxia Andrômeda</h2>
+            <p>Uma das galáxias mais próximas da Via Láctea, cheia de estrelas e planetas.</p>
+        </div>
+        <div class="card">
+            <img src="./imagens/via_lactea.jpg" alt="Via Láctea">
+            <h2>Via Láctea</h2>
+            <p>A galáxia onde vivemos, contendo bilhões de estrelas.</p>
+        </div>
+    </section>
+
+    <section id="curiosidades" class="curiosidades">
+        <h2>Curiosidades do Universo</h2>
+        <ul>
+            <li>O universo tem cerca de 13,8 bilhões de anos.</li>
+            <li>Buracos negros possuem gravidade tão intensa que nada escapa deles.</li>
+            <li>Existem mais estrelas no universo do que grãos de areia na Terra.</li>
+            <li>Algumas galáxias estão se afastando de nós a milhões de km/h.</li>
+        </ul>
+    </section>
+
+    <section class="interacao">
+        <button onclick="mostrarMensagem()">Clique para aprender mais</button>
+        <p id="mensagem"></p>
+    </section>
+
+    <footer>
+        <p>Explorando o Universo &copy; 2025 Desenvolvido por Sabrina Boani</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
